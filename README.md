@@ -162,13 +162,7 @@ Percentage
 Grade
 Result
 Remarks
-
-You can add screenshots here later:
-
-## Screenshots
-
-![Home Page](./screenshots/home.png)
-![Result Card](./screenshots/result-card.png)
+)
 🔍 Learning Highlights
 
 This project is useful for understanding:
